@@ -1,32 +1,26 @@
 <img src="./assets/hero.svg" width="100%" alt="Nithish Baddula. I build AI agents that ask before they act. AI Innovation Engineer at CompQsoft Digital, Hyderabad.">
 
-I turn plain-language requests into finished work: the agent understands the ask, checks real data, gets a yes, does the job and keeps a record. At **CompQsoft Digital** I build with Copilot Studio and Power Platform, and with n8n, LangChain and MCP when a job needs code.
+<img src="./assets/two-ways.svg" width="100%" alt="The same agent, built two ways: inside Microsoft with Copilot Studio, Power Automate and Dataverse, or in code with Claude, GPT, Gemini, MCP, LangChain and n8n.">
 
-<img src="./assets/run.svg" width="100%" alt="Example agent run. The user asks for a review with Priya on Friday. The agent checks both calendars, finds Friday 3 pm, asks for confirmation, then books it and saves the run to history.">
+**Give me the process and I'll pick the side that fits.** If your team lives in Teams and SharePoint, the agent goes there. If it needs its own models, tools or voice, I build it in code. Either way it checks real data, asks before anything consequential, and keeps a record.
 
-### Four rules my agents follow
+<img src="./assets/built.svg" width="100%" alt="What I have worked on: an HR assistant, incident reporting, a webinar dashboard, email agents, voice agents and MCP servers.">
 
-1. **Ask first.** Nothing consequential happens without a yes.
-2. **Look it up.** Answers come from tools and approved sources, not guesses.
-3. **Write it down.** Every result lands in one system of record.
-4. **Survive a retry.** Running twice never creates duplicates.
-
-<img src="./assets/stack.svg" width="100%" alt="Stack drawn as a metro map with four lines meeting at the agent: Microsoft, AI, Code, and Data and automation. The full list is below.">
+<img src="./assets/tools.svg" width="100%" alt="A wall of 74 tools I build with or test. The full list is below.">
 
 <details>
-<summary><b>Read the stack as text</b></summary>
+<summary><b>Read all 74 tools as text</b></summary>
 
-| Line | Stops |
+| Area | Tools |
 | :--- | :--- |
-| **Microsoft** | Copilot Studio, Power Apps, Power Automate, Dataverse, Microsoft Graph, SharePoint, Teams |
-| **AI** | LangChain, RAG, MCP, LLMs, SLMs, VLMs |
-| **Code** | TypeScript, Python, JavaScript, React, React Native, Next.js, Node.js |
-| **Data and automation** | n8n, REST APIs, webhooks, PostgreSQL, Supabase, Prisma |
+| **Microsoft** | Copilot Studio, Power Apps, Power Automate, Power Platform CLI, Dataverse, Microsoft Graph, Microsoft 365, Teams, SharePoint, Azure |
+| **AI models and agents** | OpenAI, ChatGPT, Claude, Gemini, Vertex AI, Grok, DeepSeek, Meta AI, Perplexity, OpenRouter, LangChain, MCP, n8n |
+| **AI coding** | Claude Code, Codex, Cursor, GitHub |
+| **Voice** | ElevenLabs, Cartesia, Soniox, Ultravox, Smallest.ai, Maya, Omi |
+| **Code** | TypeScript, JavaScript, Python, Rust, React, React Native, Expo, Next.js, Node.js, Bun, Hono, Tailwind CSS |
+| **Data and hosting** | PostgreSQL, Supabase, MongoDB, Redis, Prisma, BullMQ, Vercel, Railway, Cloudflare, Netlify, AWS, Google Cloud, Docker, Traefik |
+| **Design, content and ops** | Notion, Remotion, Figma, Telegram, Blender, PostHog, Postman, Obsidian, Canva, Resend, Google Sheets, Higgsfield, HyperFrames, WhatsApp |
 
 </details>
 
-### Featured project
-
-<a href="https://github.com/nithi5588/OMI"><img src="./assets/omi.svg" width="100%" alt="OMI, MCP Orchestrator. A React Native prototype that maps speech to 15 MCP tools. Tool calls are simulated for now. Open the repo."></a>
-
-<a href="https://www.linkedin.com/in/nithish-baddula/"><img src="./assets/linkedin.svg" width="100%" alt="Got a process an agent should run? Message me on LinkedIn."></a>
+<a href="https://www.linkedin.com/in/nithish-baddula/"><img src="./assets/say-hi.svg" width="100%" alt="Say hi. Message me on LinkedIn."></a>
